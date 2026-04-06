@@ -1,0 +1,438 @@
+/* 1. Reset e Estilos Gerais */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Configuração da Seção Principal */
+.hero {
+  position: relative;
+  height: 100vh; /* Altura de 100% da tela */
+  width: 100%;
+  background-image: url('/EuroTour_redirecinamento_atividade/fotos/joshuaworoniecki-merry-christmas-5219496.jpg'); 
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  overflow: hidden;
+}
+
+/* Camada escura sobre a foto (Overlay) */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* 50% de preto para destacar o texto */
+  z-index: 1;
+}
+
+/* Conteúdo do Texto */
+.hero-content {
+  position: relative;
+  z-index: 2; /* Fica acima do overlay */
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-family: 'Arial Black', sans-serif;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Botão de Destaque */
+.btn-chamada {
+  padding: 15px 40px;
+  background-color: #ff5a5f;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.btn-chamada:hover {
+  background-color: #e0484d;
+  transform: scale(1.05);
+}
+/* 1. Reset de margens da página (Isso remove as bordas brancas laterais) */
+body, html {
+  margin: 0;
+  padding: 0;
+    width: 100%;
+  overflow-x: hidden; /* Evita barra de rolagem horizontal indesejada */
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f4f4;
+  line-height: 1.6;
+}
+
+/* 2. Layout Masonry (Galeria) */
+.galeria-masonry {
+  column-count: 3; /* Número de colunas no desktop */
+  column-gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f4f4;
+  line-height: 1.6;
+}
+
+/* 2. Layout Masonry (Galeria) */
+.galeria-masonry {
+  column-count: 3; /* Número de colunas no desktop */
+  column-gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.galeria-horizontal {
+  display: flex;             /* Ativa o alinhamento lado a lado */
+  flex-direction: row;       /* Garante que os itens fiquem em linha */
+  justify-content: center;   /* Centraliza os cards na tela */
+  gap: 25px;                 /* Espaçamento uniforme entre os cards */
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;           /* Permite que os cards pulem de linha em telas pequenas */
+}
+
+/* 3. Estilo dos Cards */
+
+.item-viagem {
+  display: inline-block; /* Impede que o card quebre entre colunas */
+  width: 100%;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+              box-shadow 0.3s ease;
+  cursor: zoom-in;
+}
+.item-viagem {
+  flex: 1;                   /* Faz todos os cards terem a mesma largura */
+  min-width: 300px;          /* Impede que fiquem espremidos demais */
+  max-width: 380px;          /* Limita a largura para não ficarem gigantes */
+  
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;    /* Mantém imagem em cima e texto embaixo */
+}
+
+.item-viagem img {
+  width: 100%;
+  height: 220px;             /* Fixa uma altura para alinhar todos os cards */
+  object-fit: cover;         /* Corta a imagem sem distorcer para preencher o espaço */
+  display: block;
+    transition: filter 0.3s ease;
+}
+
+.card-body {
+  padding: 20px;
+  flex-grow: 1;              /* Faz o corpo ocupar o espaço restante */
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body h3 {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 20px;
+  flex-grow: 1;              /* Empurra o link "Abrir Foto" para o final */
+}
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* 4. Efeitos de Hover */
+.item-viagem:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.item-viagem:hover img {
+  filter: brightness(0.9);
+}
+
+.btn-ver-mais {
+  background: none;
+  border: none;
+  color: #ff5a5f;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* Container escondido por padrão */
+.lightbox {
+  display: none; 
+  position: fixed;
+  z-index: 9999; /* Garante que fique acima de tudo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9); /* Preto com 90% de opacidade */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Imagem dentro do Lightbox */
+#img-ampliada {
+  max-width: 90%;
+  max-height: 80%;
+  border: 4px solid white;
+  border-radius: 4px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.8);
+}
+
+/* Botão de fechar (o X) */
+.fechar {
+  position: absolute;
+  top: 25px;
+  right: 40px;
+  color: #fff;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fechar:hover { color: #ff5a5f; }
+
+
+/* 3. Estilo dos Cards */
+.item-viagem {
+  display: block;
+  width: 100%;
+  margin-bottom: 120px;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+              box-shadow 0.3s ease;
+  cursor: zoom-in;
+}
+
+.item-viagem img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: filter 0.3s ease;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* 4. Efeitos de Hover */
+.item-viagem:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.item-viagem:hover img {
+  filter: brightness(0.9);
+}
+
+.btn-ver-mais {
+  background: none;
+  border: none;
+  color: #ff5a5f;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+/* 2. Rodapé Full Width */
+.footer {
+  background-color: #1a1a1a;
+  width: 100vw;           /* 100% da largura da visão do usuário */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;     /* Truque para centralizar ignorando containers pais */
+  margin-right: -50vw;
+  
+  padding: 60px 0;
+  color: #ffffff;
+  clear: both;
+  display: block;
+  column-span: all;       /* Importante para o seu layout Masonry */
+}
+
+.footer-container {
+  max-width: 1200px;      /* O conteúdo de texto NÃO fica infinito, ele fica centralizado */
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;        /* Espaço de segurança para o texto não colar no canto em telas pequenas */
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 30px;
+}
+
+.footer-col h4 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 span {
+  color: #ff5a5f; /* Cor de destaque igual aos botões */
+}
+
+.footer-col h5 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.footer-col p {
+  font-size: 0.9rem;
+  color: #bbb;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+/* Links e Listas */
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a, .social-links a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover, .social-links a:hover {
+  color: #ff5a5f;
+}
+
+/* Redes Sociais */
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+/* Rodapé Inferior (Copyright) */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 0.8rem;
+  color: #777;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-col p {
+    margin: 0 auto 20px;
+  }
+  .social-links {
+    justify-content: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Animação simples para abertura */
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* 6. Responsividade */
+@media (max-width: 992px) {
+  .galeria-masonry {
+    column-count: 2; /* 2 colunas para tablets */
+  }
+}
+
+@media (max-width: 600px) {
+  .galeria-masonry {
+    column-count: 1; /* 1 coluna para celulares */
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+}

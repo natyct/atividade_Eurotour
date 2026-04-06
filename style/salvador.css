@@ -1,0 +1,141 @@
+/* Reutilizamos o reset e base do estilo anterior */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; line-height: 1.6; }
+
+/* Hero Específica de Salvador */
+.hero-salvador {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1583031853205-095166249fe0?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 { font-family: 'Montserrat', sans-serif; font-size: 4rem; text-transform: uppercase; }
+.hero-content h1 span { color: #ffbc00; /* Amarelo Ouro da Bahia */ }
+
+/* Conteúdo */
+.container { max-width: 1100px; margin: 80px auto; padding: 0 20px; }
+
+h2 { font-family: 'Montserrat', sans-serif; margin-bottom: 40px; position: relative; }
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ffbc00; /* Linha amarela temática */
+    margin-top: 10px;
+}
+
+.grid-info { display: grid; grid-template-columns: 2fr 1fr; gap: 50px; }
+
+.img-detalhe {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.highlight-box.bahia {
+    background: #fffcf0; /* Fundo levemente amarelado */
+    padding: 30px;
+    border-left: 5px solid #ffbc00;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Botão Padrão Eurotou */
+.btn-primary {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #ff5a5f; /* Coral da marca Eurotou */
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover { transform: scale(1.05); background-color: #e34a4f; }
+
+.footer-minimal { background: #1a1a1a; color: #777; text-align: center; padding: 40px 0; }
+/* 2. Rodapé Full Width */
+.footer {
+  background-color: #1a1a1a;
+  width: 100vw;           /* 100% da largura da visão do usuário */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;     /* Truque para centralizar ignorando containers pais */
+  margin-right: -50vw;
+  
+  padding: 60px 0;
+  color: #ffffff;
+  clear: both;
+  display: block;
+  column-span: all;       /* Importante para o seu layout Masonry */
+}
+
+.footer-container {
+  max-width: 1200px;      /* O conteúdo de texto NÃO fica infinito, ele fica centralizado */
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;        /* Espaço de segurança para o texto não colar no canto em telas pequenas */
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 30px;
+}
+
+.footer-col h4 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 span {
+  color: #ff5a5f; /* Cor de destaque igual aos botões */
+}
+
+.footer-col h5 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.footer-col p {
+  font-size: 0.9rem;
+  color: #bbb;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+/* Links e Listas */
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a, .social-links a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover, .social-links a:hover {
+  color: #ff5a5f;
+}
+/* Mobile */
+@media (max-width: 768px) {
+    .grid-info { grid-template-columns: 1fr; }
+    .hero-content h1 { font-size: 2.8rem; }
+}
